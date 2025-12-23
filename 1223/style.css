@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #111;
+  background: #fff;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: radial-gradient(circle at top, #ffb347, #ff7a2f);
+  padding: 80px 40px;
+}
+
+.hero-inner {
+  max-width: 1280px;
+  margin: auto;
+}
+
+.logo {
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  text-decoration: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.btn.primary {
+  background: #fff;
+  color: #ff6a00;
+}
+
+.btn.primary:hover {
+  background: #f2f2f2;
+}
+
+.btn.ghost {
+  border: 1px solid rgba(255,255,255,0.6);
+  color: #fff;
+}
+
+.btn.ghost:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+.btn.secondary {
+  display: inline-block;
+  margin-top: 24px;
+  border: 1px solid #111;
+  color: #111;
+}
+
+.btn.secondary:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 100px 40px;
+}
+
+.intro h1 {
+  font-size: 56px;
+  margin-bottom: 24px;
+}
+
+.lead {
+  max-width: 520px;
+  color: #444;
+}
+
+/* ---------- Contents ---------- */
+.contents {
+  margin: 120px 0;
+}
+
+.content-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.content-list a {
+  padding: 16px;
+  border: 1px solid #eee;
+  text-decoration: none;
+  color: #111;
+  transition: 0.2s;
+}
+
+.content-list a:hover {
+  border-color: #ff6a00;
+  color: #ff6a00;
+}
+
+/* ---------- Section ---------- */
+.section-head {
+  margin-bottom: 40px;
+}
+
+.number {
+  color: #ff6a00;
+  font-weight: 600;
+}
+
+.section-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.section-body p {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- Responsive Image ---------- */
+.image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 40px;
+  text-align: center;
+  color: #777;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .intro h1 {
+    font-size: 40px;
+  }
+
+  .section-body {
+    grid-template-columns: 1fr;
+  }
+}
